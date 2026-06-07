@@ -1,0 +1,241 @@
+/* ============================================================
+   form.css  –  Newsletter Signup Form Styles
+   NexaCore Corporation Newsletter
+   ITC293 Assessment 4  |  Author: Himanshu Sharma
+   ============================================================ */
+
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body type selector */
+body {
+    font-family: 'Open Sans', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1a3a5c 0%, #2a5585 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+/* h1 type selector */
+h1 {
+    font-family: 'Raleway', 'Segoe UI', sans-serif;
+    color: #1a3a5c;
+    font-size: 1.55rem;
+    margin-bottom: 6px;
+    line-height: 1.25;
+}
+
+h2 {
+    font-family: 'Raleway', 'Segoe UI', sans-serif;
+    color: #e8a020;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+p { margin-bottom: 0.8em; }
+
+/* form type selector */
+form {
+    width: 100%;
+}
+
+/* label type selector */
+label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #3d4a5c;
+    margin-bottom: 5px;
+}
+
+/* input type selector */
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #d0d8e4;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    background: #f9fbfd;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    font-family: inherit;
+}
+input[type="text"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: #1a3a5c;
+    box-shadow: 0 0 0 3px rgba(26,58,92,0.12);
+    background: #fff;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #d0d8e4;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #1a1a2e;
+    background: #f9fbfd;
+    resize: vertical;
+    font-family: inherit;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+textarea:focus {
+    outline: none;
+    border-color: #1a3a5c;
+    box-shadow: 0 0 0 3px rgba(26,58,92,0.12);
+    background: #fff;
+}
+
+/* button type selectors */
+button[type="submit"],
+button[type="reset"] {
+    padding: 11px 28px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    font-family: inherit;
+    letter-spacing: 0.02em;
+}
+
+button[type="submit"] {
+    background: #1a3a5c;
+    color: #ffffff;
+}
+button[type="submit"]:hover {
+    background: #e8a020;
+    transform: translateY(-2px);
+}
+
+button[type="reset"] {
+    background: #f4f7fb;
+    color: #3d4a5c;
+    border: 1.5px solid #d0d8e4;
+    margin-left: 10px;
+}
+button[type="reset"]:hover {
+    background: #e0e7ef;
+}
+
+/* ---- Form card container ---- */
+.form-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.22);
+    max-width: 640px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.form-header {
+    background: linear-gradient(135deg, #1a3a5c, #2a5585);
+    padding: 28px 32px 24px;
+    color: #fff;
+}
+.form-header h1 { color: #fff; font-size: 1.3rem; }
+.form-header p  { color: rgba(255,255,255,0.8); font-size: 0.88rem; margin: 0; }
+.form-header .logo-text {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #e8a020;
+    margin-bottom: 8px;
+}
+
+.form-body {
+    padding: 28px 32px 32px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.required-note {
+    font-size: 0.8rem;
+    color: #c0392b;
+    margin-bottom: 18px;
+    font-style: italic;
+}
+
+.req {
+    color: #c0392b;
+    font-weight: 700;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.radio-option,
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #3d4a5c;
+    cursor: pointer;
+}
+.radio-option input,
+.checkbox-option input {
+    width: 16px;
+    height: 16px;
+    accent-color: #1a3a5c;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.form-divider {
+    border: none;
+    border-top: 1px solid #d0d8e4;
+    margin: 24px 0;
+}
+
+.char-hint {
+    font-size: 0.78rem;
+    color: #6b7a8d;
+    margin-top: 4px;
+}
+
+.btn-row {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-top: 8px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Error state */
+input.error,
+input.error:focus {
+    border-color: #c0392b;
+    box-shadow: 0 0 0 3px rgba(192,57,43,0.12);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .form-header, .form-body { padding: 20px 18px; }
+    h1 { font-size: 1.2rem; }
+    .btn-row { flex-direction: column; }
+    button[type="reset"] { margin-left: 0; }
+    button[type="submit"],
+    button[type="reset"] { width: 100%; }
+}

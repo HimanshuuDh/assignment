@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Himanshu Dhimal - Web Development Skills: HTML5, CSS3, JavaScript portfolio examples.">
+    <meta name="author" content="Himanshu Dhimal">
+    <title>Web Development Skills | Himanshu Dhimal</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav>
+    <div class="nav-inner">
+        <span class="logo">H<span>.</span>Sharma</span>
+        <div class="nav-links" id="navLinks">
+            <a href="../index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="webdev.html" class="active">Web Dev</a>
+            <a href="programming.html">Programming</a>
+            <a href="communication.html">Communication</a>
+            <a href="networking.html">Networking</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="skill-hero">
+    <p class="section-label" style="color:#e8a020; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase;">Skill 1 of 4</p>
+    <h1>Web Development</h1>
+    <p>Creating responsive, standards-compliant websites using HTML5, CSS3 and JavaScript</p>
+    <div style="margin-top:14px;">
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Responsive Design</span>
+        <span class="skill-badge">Form Validation</span>
+    </div>
+</section>
+
+<main class="page-wrapper">
+
+    <!-- Why this skill -->
+    <section style="margin-bottom:40px;">
+        <p class="section-label">Relevance to NexaCore</p>
+        <h2 class="section-title">Why Web Development?</h2>
+        <div class="divider"></div>
+        <div class="two-col">
+            <div>
+                <p>NexaCore Corporation Ltd. builds and maintains enterprise web applications and client-facing portals. A candidate who understands front-end web standards can contribute from day one&mdash;whether writing clean HTML5 templates, styling components with CSS, or adding client-side validation with JavaScript.</p>
+                <p>Web development is the visible face of any technology company. Being able to create, debug, and maintain web pages means I can support NexaCore&rsquo;s internal and external projects without extensive onboarding.</p>
+            </div>
+            <div class="highlight-box">
+                <h3>How I Add Value</h3>
+                <ul>
+                    <li>Build client newsletter sign-up pages and landing pages</li>
+                    <li>Create responsive layouts that work on any device</li>
+                    <li>Write clean, validated HTML5/CSS3 code for maintainability</li>
+                    <li>Implement JS validation to reduce server-side errors</li>
+                    <li>Ensure accessibility and SEO best practices</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill levels -->
+    <section class="white-box" style="margin-bottom:32px;">
+        <h2 style="margin-bottom:18px;">Technical Proficiency</h2>
+        <div class="skill-bar"><div class="skill-bar-label"><span>HTML5 (Semantic Markup)</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="85%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>CSS3 (Selectors, Flexbox, Grid, Variables)</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>JavaScript (DOM, Events, Validation)</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>Responsive / Mobile-first Design</span><span>75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>HTML5 Form Design &amp; Validation</span><span>82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="82%"></div></div></div>
+    </section>
+
+    <!-- Examples of work -->
+    <section style="margin-bottom:40px;">
+        <p class="section-label">Work Examples</p>
+        <h2 class="section-title">Projects &amp; Demonstrations</h2>
+        <div class="divider"></div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="icon">&#128196;</div>
+                <h3>This Portfolio Website</h3>
+                <p>Six-page responsive portfolio built entirely with HTML5, CSS3 and vanilla JavaScript. Uses CSS variables, Flexbox, Grid, media queries, and reusable external stylesheets for consistency across all pages.</p>
+            </div>
+            <div class="card">
+                <div class="icon">&#128235;</div>
+                <h3>NexaCore Newsletter Form</h3>
+                <p>A styled HTML5 form with onload alert, client-side validation using JavaScript, radio buttons, checkboxes, textarea, and both submit/reset buttons. Opens in a new tab (see below).</p>
+            </div>
+            <div class="card">
+                <div class="icon">&#128202;</div>
+                <h3>ITC293 Assignments (A2 &amp; A3)</h3>
+                <p>Previous submissions of this portfolio site (A2 &amp; A3) demonstrate iterative improvement in design, navigation, code reusability, and standards compliance throughout the semester.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSS / HTML Techniques used -->
+    <section class="two-col" style="margin-bottom:40px;">
+        <div class="white-box">
+            <h3 style="color:#1a3a5c; margin-bottom:12px;">CSS Techniques Used</h3>
+            <ul>
+                <li>Universal selector (<code>*</code>) for box-sizing reset</li>
+                <li>Type selectors: <code>body</code>, <code>h1</code>&ndash;<code>h3</code>, <code>a</code>, <code>p</code>, <code>nav</code>, <code>footer</code></li>
+                <li>CSS custom properties (<code>:root</code> variables)</li>
+                <li>Flexbox layout for navigation &amp; card rows</li>
+                <li>CSS Grid for multi-column content sections</li>
+                <li>Pseudo-classes: <code>:hover</code>, <code>:focus</code>, <code>:root</code></li>
+                <li>Media queries for responsive breakpoints</li>
+                <li><code>@media print</code> for print-friendly output</li>
+                <li>CSS transitions &amp; transform effects</li>
+            </ul>
+        </div>
+        <div class="white-box">
+            <h3 style="color:#1a3a5c; margin-bottom:12px;">JavaScript Techniques Used</h3>
+            <ul>
+                <li><code>window.onload</code> to trigger form alert</li>
+                <li>DOM selection with <code>getElementById</code> &amp; <code>querySelectorAll</code></li>
+                <li>Event listeners: <code>click</code>, <code>scroll</code>, <code>DOMContentLoaded</code></li>
+                <li>Form <code>onsubmit</code> validation &mdash; returns false to prevent submission</li>
+                <li>Alert dialog boxes for user feedback</li>
+                <li><code>window.open()</code> to open form in new tab</li>
+                <li>IntersectionObserver for scroll-triggered animations</li>
+                <li>classList manipulation for active nav state</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Open Newsletter Form CTA -->
+    <section style="background:var(--primary); border-radius:var(--radius); padding:40px 32px; text-align:center; margin-bottom:16px;">
+        <p style="font-size:0.78rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#e8a020; margin-bottom:8px;">Live Demo</p>
+        <h2 style="color:#fff; margin-bottom:12px;">NexaCore Newsletter Signup Form</h2>
+        <p style="color:rgba(255,255,255,0.82); max-width:520px; margin:0 auto 20px;">Click below to open the fully validated newsletter signup form for NexaCore Corporation Ltd. in a new tab. It includes onload welcome alert, client-side validation, radio buttons, checkboxes, and styled CSS.</p>
+        <!-- This button calls the openNewsletterForm() function in javascript.js which uses window.open() -->
+        <button onclick="openNewsletterForm()" class="btn" style="font-size:1rem; padding:14px 32px;">
+            &#128235; Open Newsletter Form (New Tab)
+        </button>
+    </section>
+
+    <!-- Back to top button -->
+    <button id="backToTop" title="Back to top" style="display:none; position:fixed; bottom:28px; right:28px; background:var(--primary); color:#fff; border:none; border-radius:50%; width:46px; height:46px; font-size:1.3rem; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,0.2); z-index:200;">&#8679;</button>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+    <p>&copy; 2025 Himanshu Dhimal &mdash; ITC293 Assessment 4 &mdash; Charles Sturt University</p>
+</footer>
+
+<script src="../js/nav.js"></script>
+<!-- javascript.js provides openNewsletterForm() and skill bar animation -->
+<script src="../js/javascript.js"></script>
+</body>
+</html>
