@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexaCore Corporation Ltd. - Newsletter Signup Form">
+    <meta name="author" content="Himanshu Dhimal">
+    <title>Newsletter Signup | NexaCore Corporation Ltd.</title>
+    <!-- External CSS for the form, written in pure CSS as required -->
+    <link rel="stylesheet" href="../css/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main form card container -->
+    <div class="form-card">
+
+        <!-- Form header -->
+        <div class="form-header">
+            <p class="logo-text">NexaCore Corporation Ltd.</p>
+            <!-- Title displayed at the top of the form -->
+            <h1>Newsletter Signup</h1>
+            <p>Stay updated with the latest technology insights, company news, and exclusive offers from NexaCore.</p>
+        </div>
+
+        <!-- Form body -->
+        <div class="form-body">
+
+            <!-- Required fields note -->
+            <p class="required-note">Fields marked with <span class="req">*</span> are required.</p>
+
+            <!--
+                Form uses POST method as specified.
+                onsubmit calls validateForm() which returns false if validation fails
+                (prevents server submission) or true if valid (allows submission).
+                action="#" used as a placeholder — in production this would point to a server script.
+            -->
+            <form id="signupForm" method="post" action="#" onsubmit="return validateForm();">
+
+                <!-- ---- First Name ---- -->
+                <div class="form-group">
+                    <label for="firstName">First Name <span class="req">*</span></label>
+                    <!-- maxlength="60" sets maximum characters to 60 as specified -->
+                    <input
+                        type="text"
+                        id="firstName"
+                        name="firstName"
+                        maxlength="60"
+                        placeholder="Enter your first name"
+                        autocomplete="given-name"
+                    >
+                    <p class="char-hint">Maximum 60 characters</p>
+                </div>
+
+                <!-- ---- Last Name ---- -->
+                <div class="form-group">
+                    <label for="lastName">Last Name <span class="req">*</span></label>
+                    <!-- maxlength="60" sets maximum characters to 60 as specified -->
+                    <input
+                        type="text"
+                        id="lastName"
+                        name="lastName"
+                        maxlength="60"
+                        placeholder="Enter your last name"
+                        autocomplete="family-name"
+                    >
+                    <p class="char-hint">Maximum 60 characters</p>
+                </div>
+
+                <!-- ---- Email Address ---- -->
+                <div class="form-group">
+                    <label for="emailAddress">Email Address</label>
+                    <!-- type="email" provides built-in email format validation -->
+                    <!-- maxlength="60" sets maximum characters to 60 as specified -->
+                    <input
+                        type="email"
+                        id="emailAddress"
+                        name="emailAddress"
+                        maxlength="60"
+                        placeholder="yourname@example.com"
+                        autocomplete="email"
+                    >
+                    <p class="char-hint">Maximum 60 characters</p>
+                </div>
+
+                <hr class="form-divider">
+
+                <!-- ---- Age Range (5 Radio Buttons) ---- -->
+                <div class="form-group">
+                    <label>Age Range</label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="ageRange" value="15-25"> 15 &ndash; 25 years
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="ageRange" value="26-35"> 26 &ndash; 35 years
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="ageRange" value="36-45"> 36 &ndash; 45 years
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="ageRange" value="46-55"> 46 &ndash; 55 years
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="ageRange" value="55+"> 55+ years
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="form-divider">
+
+                <!-- ---- Services / Areas of Interest (5 Checkboxes) ---- -->
+                <div class="form-group">
+                    <label>Areas of Interest at NexaCore (select all that apply)</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="services" value="cloud"> Cloud Infrastructure &amp; Solutions
+                        </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="services" value="software"> Custom Software Development
+                        </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="services" value="support"> Managed IT Support Services
+                        </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="services" value="cybersecurity"> Cybersecurity &amp; Compliance
+                        </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="services" value="data"> Data Analytics &amp; Business Intelligence
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="form-divider">
+
+                <!-- ---- Message / Comments (Textarea) ---- -->
+                <div class="form-group">
+                    <label for="comments">Comments or Questions</label>
+                    <!--
+                        cols="60" and rows="3" as specified (minimum 60 cols, 3 rows).
+                        textarea allows users to write multi-line messages.
+                    -->
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        cols="60"
+                        rows="3"
+                        placeholder="Share any questions or specific topics you would like our newsletter to cover..."
+                    ></textarea>
+                </div>
+
+                <!-- ---- Submit and Reset Buttons ---- -->
+                <div class="btn-row">
+                    <!-- submit button triggers onsubmit validation -->
+                    <button type="submit">&#9993; Subscribe Now</button>
+                    <!-- reset button clears all form fields -->
+                    <button type="reset">&#10006; Reset Form</button>
+                </div>
+
+            </form>
+
+        </div>
+        <!-- end .form-body -->
+
+    </div>
+    <!-- end .form-card -->
+
+    <!--
+        formvalidation.js handles:
+        1. window.onload alert - welcome message
+        2. validateForm() - checks first/last name are not empty on submit
+    -->
+    <script src="../js/formvalidation.js"></script>
+
+</body>
+</html>

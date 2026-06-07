@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Himanshu Dhimal - Programming Skills: Python, Java, data analysis, algorithms.">
+    <meta name="author" content="Himanshu Dhimal">
+    <title>Programming Skills | Himanshu Dhimal</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Code block styling specific to this page */
+        pre {
+            background: #1a1a2e;
+            color: #e8a020;
+            border-radius: 6px;
+            padding: 18px 20px;
+            font-size: 0.85rem;
+            overflow-x: auto;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+        code { font-family: 'Courier New', Courier, monospace; }
+        .code-comment { color: #6b7a8d; }
+        .code-keyword { color: #5ba3e0; }
+        .code-string  { color: #82c783; }
+    </style>
+</head>
+<body>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav>
+    <div class="nav-inner">
+        <span class="logo">H<span>.</span>Sharma</span>
+        <div class="nav-links" id="navLinks">
+            <a href="../index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="webdev.html">Web Dev</a>
+            <a href="programming.html" class="active">Programming</a>
+            <a href="communication.html">Communication</a>
+            <a href="networking.html">Networking</a>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="skill-hero">
+    <p class="section-label" style="color:#e8a020; font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase;">Skill 2 of 4</p>
+    <h1>Programming</h1>
+    <p>Python and Java &mdash; data analysis, automation, algorithms, and object-oriented design</p>
+    <div style="margin-top:14px;">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">Java</span>
+        <span class="skill-badge">C</span>
+        <span class="skill-badge">OOP</span>
+        <span class="skill-badge">Data Analysis</span>
+        <span class="skill-badge">Algorithms</span>
+    </div>
+</section>
+
+<main class="page-wrapper">
+
+    <!-- Why this skill -->
+    <section style="margin-bottom:40px;">
+        <p class="section-label">Relevance to NexaCore</p>
+        <h2 class="section-title">Why Programming?</h2>
+        <div class="divider"></div>
+        <div class="two-col">
+            <div>
+                <p>NexaCore Corporation Ltd. develops custom software for enterprise clients. Strong programming skills mean I can contribute to building, testing, and maintaining code across their software projects. Python is widely used for automation, data processing, and scripting; Java underpins NexaCore&rsquo;s enterprise application stack.</p>
+                <p>Programming is the core engine of any technology business. Whether automating reports, writing back-end logic, or building data pipelines, solid programming knowledge makes a team member highly productive from day one.</p>
+            </div>
+            <div class="highlight-box">
+                <h3>Demonstrated Competencies</h3>
+                <ul>
+                    <li>ITC106: Built a parking data analysis system in Python (Assessment 4)</li>
+                    <li>ITC211 / ITC212: Java object-oriented programming projects</li>
+                    <li>ITC114: Foundational programming logic in C and Python</li>
+                    <li>Writing black-box test documents for software QA</li>
+                    <li>Understanding of binary representation and MARIE architecture</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill levels -->
+    <section class="white-box" style="margin-bottom:32px;">
+        <h2 style="margin-bottom:18px;">Technical Proficiency</h2>
+        <div class="skill-bar"><div class="skill-bar-label"><span>Python</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="80%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>Java (OOP)</span><span>65%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="65%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>C Programming</span><span>55%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="55%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>Data Analysis (Python)</span><span>75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="75%"></div></div></div>
+        <div class="skill-bar"><div class="skill-bar-label"><span>Software Testing / QA</span><span>70%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-width="70%"></div></div></div>
+    </section>
+
+    <!-- Code Example -->
+    <section style="margin-bottom:40px;">
+        <p class="section-label">Work Example</p>
+        <h2 class="section-title">Python: Parking Data Analysis (ITC106 A4)</h2>
+        <div class="divider"></div>
+        <p>The following snippet illustrates the kind of Python logic I built for ITC106 Assessment 4 &mdash; reading parking data, computing statistics, and reporting results:</p>
+        <div class="white-box" style="padding:0; overflow:hidden;">
+<pre><code><span class="code-comment"># ITC106 Assessment 4 - Parking Data Analysis System
+# Author: Himanshu Dhimal</span>
+
+<span class="code-keyword">def</span> analyse_parking_data(filename):
+    <span class="code-string">"""Read parking records and compute summary statistics."""</span>
+    total_duration = 0
+    count = 0
+    peak_hour_counts = {}
+
+    <span class="code-keyword">with</span> open(filename, <span class="code-string">'r'</span>) <span class="code-keyword">as</span> file:
+        <span class="code-keyword">for</span> line <span class="code-keyword">in</span> file:
+            parts = line.strip().split(<span class="code-string">','</span>)
+            <span class="code-keyword">if</span> len(parts) == 3:
+                entry_time = <span class="code-keyword">int</span>(parts[1])
+                exit_time  = <span class="code-keyword">int</span>(parts[2])
+                duration   = exit_time - entry_time
+                total_duration += duration
+                count += 1
+                hour = entry_time // 100
+                peak_hour_counts[hour] = peak_hour_counts.get(hour, 0) + 1
+
+    avg_duration = total_duration / count <span class="code-keyword">if</span> count > 0 <span class="code-keyword">else</span> 0
+    peak_hour    = max(peak_hour_counts, key=peak_hour_counts.get)
+
+    <span class="code-keyword">return</span> {
+        <span class="code-string">'average_duration'</span>: avg_duration,
+        <span class="code-string">'total_vehicles'</span>:   count,
+        <span class="code-string">'peak_hour'</span>:         peak_hour
+    }
+
+<span class="code-comment"># Run the analysis and display results</span>
+results = analyse_parking_data(<span class="code-string">'parking_data.txt'</span>)
+<span class="code-keyword">print</span>(f<span class="code-string">"Total Vehicles : {results['total_vehicles']}"</span>)
+<span class="code-keyword">print</span>(f<span class="code-string">"Average Stay   : {results['average_duration']:.1f} minutes"</span>)
+<span class="code-keyword">print</span>(f<span class="code-string">"Peak Hour      : {results['peak_hour']}:00"</span>)
+</code></pre>
+        </div>
+    </section>
+
+    <!-- Projects grid -->
+    <section style="margin-bottom:16px;">
+        <p class="section-label">Other Projects</p>
+        <h2 class="section-title">Programming Portfolio</h2>
+        <div class="divider"></div>
+        <div class="card-grid">
+            <div class="card">
+                <div class="icon">&#128202;</div>
+                <h3>ITC106 &mdash; Parking Analysis System</h3>
+                <p>Python program that reads CSV-formatted parking data, computes average stay duration, identifies peak hours, and generates a text report. Includes black-box testing documentation.</p>
+            </div>
+            <div class="card">
+                <div class="icon">&#9749;</div>
+                <h3>ITC211 &mdash; Java OOP Projects</h3>
+                <p>Object-oriented Java programs using inheritance, encapsulation, and polymorphism. Applied real-world class design to model business entities.</p>
+            </div>
+            <div class="card">
+                <div class="icon">&#128295;</div>
+                <h3>ITC114 &mdash; C Programming</h3>
+                <p>Foundational programs in C covering pointers, arrays, file I/O, and structured programming. Solidified understanding of low-level memory management.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+    <p>&copy; 2025 Himanshu Dhimal &mdash; ITC293 Assessment 4 &mdash; Charles Sturt University</p>
+</footer>
+
+<script src="../js/nav.js"></script>
+<script src="../js/javascript.js"></script>
+</body>
+</html>
